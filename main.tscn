@@ -1,0 +1,30 @@
+[gd_scene load_steps=4 format=3 uid="uid://c1hsr4rr31ckk"]
+
+[ext_resource type="Script" uid="uid://4t87vrd7mpgt" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://c7hqlt46cnanl" path="res://nano_bot.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://b1og34wpj1nip" path="res://Asset/Desk.glb" id="3_h2yge"]
+
+[node name="Node3D" type="Node3D"]
+script = ExtResource("1_0xm2m")
+
+[node name="nano_bot_3" parent="." instance=ExtResource("1_ig7tw")]
+transform = Transform3D(0.217067, 0, -0.207079, 0, 0.3, 0, 0.207079, 0, 0.217067, -4.68548, 13.8591, 8.71329)
+
+[node name="nano_bot_5" parent="." instance=ExtResource("1_ig7tw")]
+transform = Transform3D(0.0874711, 0, -0.286965, 0, 0.3, 0, 0.286965, 0, 0.0874711, -1.40589, 13.8591, 10.0558)
+
+[node name="nano_bot_4" parent="." instance=ExtResource("1_ig7tw")]
+transform = Transform3D(0.286476, 0, -0.0890575, 0, 0.3, 0, 0.0890575, 0, 0.286476, -6.13523, 13.8591, 5.41734)
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(0.626753, 0, -0.779218, 0, 1, 0, 0.779218, 0, 0.626753, -8.31649, 16.0983, 11.9653)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.658703, 0.597776, -0.456919, 0, 0.607279, 0.794489, 0.752403, -0.523332, 0.400016, -6.45773, 22.8443, 11.9093)
+light_energy = 1.5
+shadow_enabled = true
+shadow_reverse_cull_face = true
+shadow_opacity = 0.8
+
+[node name="Root Scene" parent="." instance=ExtResource("3_h2yge")]
+transform = Transform3D(-6.55671e-07, 0, 15, 0, 15, 0, -15, 0, -6.55671e-07, 0, 0, 0)
